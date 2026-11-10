@@ -1,20 +1,21 @@
-Welcome to the Windows-Maintenance-Tool wiki!
+# Windows Maintenance Tool
 
-Windows Maintenance Tool (WMT) is a portable Windows maintenance application. It can be launched directly from its executable or installed through WinGet, which registers the portable application and exposes the `wmt` terminal command.
+Windows Maintenance Tool (WMT) is a Windows 10 and Windows 11 desktop utility that brings system maintenance, software management, diagnostics, and administrative shortcuts into a searchable interface. It is built with PowerShell and WPF and is distributed as a portable executable; it is not a traditional MSI application.
 
-> **Important:** Installing WMT with WinGet does not turn it into a traditional MSI-style application. WinGet manages the portable package and its command alias; you can launch it from the Start menu or run `wmt` in a terminal.
+> **Use system-maintenance tools carefully.** Some WMT actions change Windows settings, remove files, alter drivers, or affect network access. Read the description and confirmation prompt, make a backup when appropriate, and run only actions you understand.
 
-## Start here
+## Get started
 
-- [Install and launch WMT](Installation.md)
-- [Using WMT](Using-WMT.md)
-- [Troubleshooting](Troubleshooting.md)
-- [Updates and release channels](Updates-and-Releases.md)
-- [Security and release verification](Security.md)
+- [Install and launch WMT](Installation.md) using WinGet, a portable release, or the source script.
+- [Learn the interface and features](Using-WMT.md), including software updates, cleanup, drivers, system repair, tweaks, and automation.
+- [Troubleshoot common problems](Troubleshooting.md) and prepare useful details for a bug report.
+- [Understand stable and rolling releases](Updates-and-Releases.md) and how to verify downloads.
+- [Read about privacy and local data](Privacy.md).
+- [Review security and artifact verification](Security.md).
 
 ## Quick start
 
-Install from an elevated or normal PowerShell/Windows Terminal session:
+Install the WinGet package from PowerShell or Windows Terminal:
 
 ```powershell
 winget install --id Chaython.WindowsMaintenanceTool --exact
@@ -26,21 +27,26 @@ After installation, open a new terminal and run:
 wmt
 ```
 
-You can also launch WMT from the Start menu. Most maintenance operations request administrator privileges when required.
+You can also launch WMT from the Start menu. The WinGet package manages a portable application; it does not install WMT as a conventional MSI program. Use WinGet to update or uninstall a WinGet-managed copy.
 
-## What WMT does
+## What it can do
 
-WMT brings Windows updates, package management, system repair, cleanup, driver inventory, networking, firewall management, system tweaks, disk analysis, compression, startup management, restore-point tools, and diagnostics into one searchable GUI.
+WMT includes tools for Windows and third-party software updates, repair and recovery, cleanup, driver inventory, network and DNS settings, firewall rules, system tweaks, disk analysis, NTFS compression, startup management, restore points, and system reports. Optional provider integrations can also search or manage software and game libraries.
 
-See the [project README](../../README.md) for the full feature list, screenshots, requirements, and project links.
+The exact tools and available actions can vary by WMT version, Windows configuration, provider installation, authentication, and permissions. See [Using WMT](Using-WMT.md) for a feature-by-feature guide.
 
-## Requirements
+## Requirements and permissions
 
-- Windows 10 or Windows 11
-- PowerShell 5.1 or later for the script-based launch
-- Administrator privileges for many system-maintenance operations
-- Internet access for online package providers, metadata, downloads, and community cleaner definitions
+- Windows 10 or Windows 11.
+- PowerShell 5.1 or later for running the PowerShell script directly.
+- Internet access for online scans, provider metadata, downloads, and community cleaner definitions. Many local tools can still be used without internet access.
+- Administrator access for many system-maintenance actions. Some features request elevation for an individual action; the source batch launcher may request elevation when starting the app.
 
-## Support
+## Project links
 
-For bugs or feature requests, use the [GitHub Issues](https://github.com/Chaython/Windows-Maintenance-Tool/issues) page. Include your WMT version, Windows version, reproduction steps, and relevant error or activity-log output.
+- [Source code and project README](https://github.com/Chaython/Windows-Maintenance-Tool)
+- [Stable releases](https://github.com/Chaython/Windows-Maintenance-Tool/releases/latest)
+- [Issues and feature requests](https://github.com/Chaython/Windows-Maintenance-Tool/issues)
+- [Published privacy policy](https://github.com/Chaython/Windows-Maintenance-Tool/blob/Main/PRIVACY.md)
+
+When reporting a problem, include the WMT version, Windows version, installation method, exact reproduction steps, and the complete error or relevant activity-log output. Do not post passwords, access tokens, or other credentials.
