@@ -35,7 +35,7 @@ The target picker offers 53 categories:
 
 | Area | Categories |
 | --- | --- |
-| **Shared components** | Missing Shared DLLs, ActiveX & COM Issues, Type Libraries (TLB), Orphaned CLSID Servers, Orphaned COM+ / DCOM Apps |
+| **Shared components** | Missing Shared DLLs, ActiveX & COM Issues, Type Libraries (TLB), Orphaned CLSID Servers, Orphaned AppID Entries, Orphaned COM+ / DCOM Apps |
 | **File associations and apps** | Unused File Extensions (System), Unused File Extensions (User), Applications (Registered), Application Paths, App Paths (Executables), File Associations, Invalid Default Icons, App Execution Aliases |
 | **Installer and uninstall data** | Installer Folders, Obsolete Software (Uninstall), Uninstall Metadata Values |
 | **Startup and policies** | Run At Startup, RunOnce & Policy Startup, Image File Execution Options, Scheduled Task Cache, Scheduled Task Actions |
@@ -62,7 +62,7 @@ The results window is titled **Deep Registry Cleaner**.
 | **Default** | Whether the row is checked by default |
 | **Type** | Registry value type or entry type |
 | **Value** | Value name |
-| **Data** | Current value data |
+| **Data (Path/Value)** | Current value data |
 | **Display Key** | Friendly registry path |
 | **Exact Registry Path** | Full path used for the fix |
 | **Why Flagged** | Explanation of the detection rule |
@@ -73,13 +73,14 @@ The results window is titled **Deep Registry Cleaner**.
 - **Review-only rows** are never fixed automatically and stay unselected.
 - Press **Enter** to toggle the check state of the highlighted rows.
 - Right-click a row to open its key in Registry Editor or copy details to the clipboard.
-- **Show Protected Entries** reveals rows that WMT will not modify.
+- The **Show Protected Entries** checkbox reveals rows that WMT will not modify.
 
 ### Window actions
 
+A **Show Protected Entries** checkbox sits with these buttons and controls whether protected rows appear in the list.
+
 | Button | Purpose |
 | --- | --- |
-| **Show Protected Entries** | Toggles display of protected rows |
 | **Copy Selected Details** | Copies the selected findings as text |
 | **Copy All Details** | Copies every finding as text |
 | **Fix Selected Issues...** | Applies the checked fixes after confirmation |
@@ -127,12 +128,12 @@ To undo a cleanup manually, double-click the `.reg` backup and confirm the merge
 - Software that is installed but currently offline, on a disconnected drive, or in a nonstandard location can look broken.
 - Entries owned by Windows TrustedInstaller may be reported but not fixable without taking ownership.
 - The scanner does not compact the registry hive, defragment it, or improve performance by itself.
-- Registry cleaning is not a substitute for reinstalling a broken application or repairing Windows with [System Health](System-Health.md).
+- Registry cleaning is not a substitute for reinstalling a broken application or repairing Windows with [System Health](System-Health).
 
 ## Related pages
 
-- [Cleanup](Cleanup.md)
-- [Startup and Restore](Startup-and-Restore.md)
-- [System Health](System-Health.md)
-- [Security](Security.md)
-- [Settings and Data](Settings-and-Data.md)
+- [Cleanup](Cleanup)
+- [Startup and Restore](Startup-and-Restore)
+- [System Health](System-Health)
+- [Security](Security)
+- [Settings and Data](Settings-and-Data)

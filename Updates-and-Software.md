@@ -1,6 +1,6 @@
 # Updates and software
 
-The **Updates** page (titled **Package Updates**) is WMT's software inventory and update workspace. It scans the package providers you enable, lists installed packages that have a newer version, and can update, ignore, or uninstall them. The same page hosts the [Software Catalog](Software-Catalog.md) and [Game Library](Game-Library.md) sub-views.
+The **Updates** page (titled **Package Updates**) is WMT's software inventory and update workspace. It scans the package providers you enable, lists installed packages that have a newer version, and can update, ignore, or uninstall them. The same page hosts the [Software Catalog](Software-Catalog) and [Game Library](Game-Library) sub-views.
 
 ![Package Updates page with update rows](images/01-updates.png)
 
@@ -39,7 +39,7 @@ Opening the page does not start a scan.
 - The status line and progress bar report the active provider; the activity log records start, completion, timeout, and error details.
 - The scan can be repeated at any time. Results replace the previous list.
 
-If **Background Jobs** and update scans are enabled, WMT also performs one scan at launch even when the automatic interval is **Disabled**. Scheduled scans run while WMT is open or hidden in the tray. See [Background Jobs and Tray](Background-Jobs-and-Tray.md).
+If **Background Jobs** and update scans are enabled, WMT also performs one scan at launch even when the automatic interval is **Disabled**. Scheduled scans run while WMT is open or hidden in the tray. See [Background Jobs and Tray](Background-Jobs-and-Tray).
 
 ## Apply updates
 
@@ -58,7 +58,7 @@ Updates run through each provider's native mechanism, so behavior differs:
 - **Windows Update** uses the Windows Update Agent and can install updates that are not exposed as packages elsewhere.
 - **Microsoft Store** uses the Store CLI where available.
 - Language and tooling providers run their own upgrade commands, such as `pip`, `npm`, `choco`, `scoop`, `gem`, `cargo`, `dotnet tool`, and PowerShell module updates.
-- **Steam**, **Epic (Legendary)**, and **GOG (GOGDL)** updates are handled with the game-library workflows and may appear in [Your Library](Game-Library.md).
+- **Steam**, **Epic (Legendary)**, and **GOG (GOGDL)** updates are handled with the game-library workflows and may appear in [Your Library](Game-Library).
 
 Some updates require a restart, sign-out, or provider-specific post-install step. WMT reports the provider's exit status but does not force a restart.
 
@@ -157,7 +157,7 @@ Choose **Save & Close** to apply. Provider settings are stored in `settings.json
 
 - The **Activity Log** in the main window is in-memory and is cleared when WMT exits.
 - Provider **Log files** keeps transcripts and install logs, commonly under `data\package-install-logs`.
-- **Debug Logs** in [Support & Credits](Settings-and-Data.md) adds extra internal diagnostic logging.
+- **Debug Logs** in [Support & Credits](Background-Jobs-and-Tray) adds extra internal diagnostic logging.
 - `data\last-crash.txt` records the last captured crash or monitor diagnostic.
 
 Logs can contain usernames, paths, package IDs, and network details. Review them before sharing.
@@ -176,8 +176,8 @@ Logs can contain usernames, paths, package IDs, and network details. Review them
 
 ## Related pages
 
-- [Software Catalog](Software-Catalog.md)
-- [Game Library](Game-Library.md)
-- [Background Jobs and Tray](Background-Jobs-and-Tray.md)
-- [Settings and Data](Settings-and-Data.md)
-- [Troubleshooting](Troubleshooting.md)
+- [Software Catalog](Software-Catalog)
+- [Game Library](Game-Library)
+- [Background Jobs and Tray](Background-Jobs-and-Tray)
+- [Settings and Data](Settings-and-Data)
+- [Troubleshooting](Troubleshooting)

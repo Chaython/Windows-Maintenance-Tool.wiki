@@ -107,7 +107,7 @@ Automatic runs:
 2. Ignore configured poorly-compressed extensions.
 3. Invoke `compact.exe` only when recompression is needed.
 
-The tracker stores state in `data\compact-tracker.json`. Worker state, the generated worker script, and logs are secured under `ProgramData\WindowsMaintenanceTool`.
+The tracker stores state in `ProgramData\WindowsMaintenanceTool\compact-tracker.json`. The generated worker script and logs are secured in the same folder so the SYSTEM task can use them.
 
 ## Schedule automatic recompression
 
@@ -124,7 +124,7 @@ The **AUTO RECOMPRESS** row controls the scheduled task:
 
 Choose a schedule, enter a custom interval if needed, and click **Apply**. The status text shows whether the task was created or updated.
 
-The schedule is a standalone Windows Scheduled Task that runs as **SYSTEM**. It continues to work after WMT is closed, and WMT does not need to remain open or in the tray. Because the task runs as SYSTEM, it can compress targets that a standard user cannot modify.
+The schedule is a standalone Windows Scheduled Task named **Windows Maintenance Tool - Compact Recompress** that runs as **SYSTEM**. It continues to work after WMT is closed, and WMT does not need to remain open or in the tray. Because the task runs as SYSTEM, it can compress targets that a standard user cannot modify.
 
 Turning the schedule to **Off** removes or disables the task. It does not decompress anything.
 
@@ -139,8 +139,8 @@ Turning the schedule to **Off** removes or disables the task. It does not decomp
 
 ## Related pages
 
-- [Utilities](Utilities.md)
-- [Disk Usage Analyzer](Disk-Usage-Analyzer.md)
-- [My Device](My-Device.md)
-- [Background Jobs and Tray](Background-Jobs-and-Tray.md)
-- [Settings and Data](Settings-and-Data.md)
+- [Utilities](Utilities)
+- [Disk Usage Analyzer](Disk-Usage-Analyzer)
+- [My Device](My-Device)
+- [Background Jobs and Tray](Background-Jobs-and-Tray)
+- [Settings and Data](Settings-and-Data)

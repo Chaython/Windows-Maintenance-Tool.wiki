@@ -35,85 +35,85 @@ If a feature does not offer a preview, read its confirmation prompt especially c
 
 Open **Updates**, choose **Refresh All** (or press **F5**), review the rows, then update checked packages or all packages. Providers are optional and can finish independently.
 
-See [Updates and Software](Updates-and-Software.md).
+See [Updates and Software](Updates-and-Software).
 
 ### Install a popular application
 
 Open **Updates > Software Catalog**, filter by category, select applications, and choose **Install Selected**. The catalog uses WinGet.
 
-See [Software Catalog](Software-Catalog.md).
+See [Software Catalog](Software-Catalog).
 
 ### Find and manage games
 
 Open **Software Catalog > Your Library** to combine Steam, Epic/Legendary, and GOG/GOGDL titles. Refresh the library after changing provider sign-in or library paths.
 
-See [Game Library](Game-Library.md).
+See [Game Library](Game-Library).
 
 ### Repair Windows files
 
 Open **System Health** and run **SFC Scan**, **DISM Check**, **DISM Restore**, **CHKDSK**, or the combined **Quick Fix**. Repairs can take a long time.
 
-See [System Health](System-Health.md).
+See [System Health](System-Health).
 
 ### Find what is using disk space
 
 Open **Utilities > Disk Usage** or **My Device > Storage Drives > Disk Usage**, choose a folder or drive, and scan. Use the treemap and Details view to inspect large items before deleting anything.
 
-See [Disk Usage Analyzer](Disk-Usage-Analyzer.md).
+See [Disk Usage Analyzer](Disk-Usage-Analyzer).
 
 ### Clean temporary files and caches
 
 Open **Cleanup > Delete Temp Files**. The advanced cleaner lets you filter rules, analyze targets, and clean only what you select. Review protected or in-use items instead of forcing them.
 
-See [Cleanup](Cleanup.md).
+See [Cleanup](Cleanup).
 
 ### Clean the registry
 
 Open **Cleanup > Clean Registry**, choose scan areas, run the deep scan, and review risk, confidence, and default action before applying fixes. WMT creates a backup first.
 
-See [Registry Cleaner](Registry-Cleaner.md).
+See [Registry Cleaner](Registry-Cleaner).
 
 ### Compress a folder or drive
 
 Open **Utilities > Compact Compression**, choose a folder or local NTFS drive, select a method, and compress. Add the target to the tracked list if you want scheduled recompression.
 
-See [Compact Compression](Compact-Compression.md).
+See [Compact Compression](Compact-Compression).
 
 ### Review or remove drivers
 
 Open **Drivers** to inventory third-party Driver Store packages. Back up drivers before removing old or unattached packages, and treat status labels as guidance rather than a guarantee of safety.
 
-See [Drivers](Drivers.md).
+See [Drivers](Drivers).
 
 ### Change DNS or network settings
 
 Open **Network & DNS** for diagnostics, DNS presets, custom DNS, DoH templates, routes, and hosts management. Record your current configuration first.
 
-See [Network and DNS](Network-and-DNS.md).
+See [Network and DNS](Network-and-DNS).
 
 ### Manage firewall rules
 
 Open **Firewall** to search, add, edit, enable, disable, delete, import, or export rules. Verify direction, action, protocol, and port before saving.
 
-See [Firewall](Firewall.md).
+See [Firewall](Firewall).
 
 ### Change Windows settings
 
 Open **Tweaks** and read each button's current state and action. Export a JSON snapshot before applying a large set of changes.
 
-See [Tweaks](Tweaks.md).
+See [Tweaks](Tweaks).
 
 ### Manage startup items and restore points
 
 Open **Utilities > Startup Manager** or **Utilities > Restore Manager**. Disable startup entries only when you recognize the publisher; create restore points before major changes.
 
-See [Startup and Restore](Startup-and-Restore.md).
+See [Startup and Restore](Startup-and-Restore).
 
 ### Run reports and other utilities
 
-Open **Utilities** for system reports, WinRE status, SSD trim, .NET roll-forward, Group Policy installation, activation, and release download statistics.
+Open **Utilities** for system reports, WinRE status, SSD trim, .NET roll-forward, Group Policy installation, and activation. Release download counts are on the separate **Download Stats** page.
 
-See [Utilities](Utilities.md).
+See [Utilities](Utilities).
 
 ## Understanding permissions and prompts
 
@@ -159,26 +159,26 @@ Never include passwords, API keys, session tokens, or unredacted credential file
 
 ## Feature guides
 
-- [Updates and Software](Updates-and-Software.md)
-- [Software Catalog](Software-Catalog.md)
-- [Game Library](Game-Library.md)
-- [System Health](System-Health.md)
-- [My Device](My-Device.md)
-- [Disk Usage Analyzer](Disk-Usage-Analyzer.md)
-- [Cleanup](Cleanup.md)
-- [Registry Cleaner](Registry-Cleaner.md)
-- [Compact Compression](Compact-Compression.md)
-- [Drivers](Drivers.md)
-- [Network and DNS](Network-and-DNS.md)
-- [Firewall](Firewall.md)
-- [Tweaks](Tweaks.md)
-- [Startup and Restore](Startup-and-Restore.md)
-- [Utilities](Utilities.md)
+- [Updates and Software](Updates-and-Software)
+- [Software Catalog](Software-Catalog)
+- [Game Library](Game-Library)
+- [System Health](System-Health)
+- [My Device](My-Device)
+- [Disk Usage Analyzer](Disk-Usage-Analyzer)
+- [Cleanup](Cleanup)
+- [Registry Cleaner](Registry-Cleaner)
+- [Compact Compression](Compact-Compression)
+- [Drivers](Drivers)
+- [Network and DNS](Network-and-DNS)
+- [Firewall](Firewall)
+- [Tweaks](Tweaks)
+- [Startup and Restore](Startup-and-Restore)
+- [Utilities](Utilities)
 
 ## Related reference
 
-- [Interface and Navigation](Interface-and-Navigation.md)
-- [Keyboard Shortcuts](Keyboard-Shortcuts.md)
-- [Background Jobs and Tray](Background-Jobs-and-Tray.md)
-- [Troubleshooting](Troubleshooting.md)
-- [Security](Security.md)
+- [Interface and Navigation](Interface-and-Navigation)
+- [Keyboard Shortcuts](Keyboard-Shortcuts)
+- [Background Jobs and Tray](Background-Jobs-and-Tray)
+- [Troubleshooting](Troubleshooting)
+- [Security](Security)

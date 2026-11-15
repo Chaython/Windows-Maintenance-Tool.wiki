@@ -89,7 +89,7 @@ Protected entries are never deleted by **Clean All**. **Clean All** confirms wit
 
 ### Automatic cleaning
 
-The **Auto clean** interval runs the cleaner in the background while WMT is open or in the tray and Background Jobs are enabled. It uses the saved enabled-rule selection, not the current dialog selection. Automatic runs are recorded in the activity log and in `data\cleaner-auto-last.json`. See [Background Jobs and Tray](Background-Jobs-and-Tray.md).
+The **Auto clean** interval runs the cleaner in the background while WMT is open or in the tray and Background Jobs are enabled. It uses the saved enabled-rule selection, not the current dialog selection. Automatic runs are recorded in the activity log and in `data\cleaner-auto-last.json`. See [Background Jobs and Tray](Background-Jobs-and-Tray).
 
 ## Fix Shortcuts (Broken Shortcut Manager)
 
@@ -119,7 +119,7 @@ WMT scans common Start menu, desktop, and startup shortcut folders. It only edit
 
 **Clean Registry** opens the registry cleaner. It is the most consequential tool on this page: registry deletions can break applications or Windows features, and not every "obsolete" key is safe to remove.
 
-See [Registry Cleaner](Registry-Cleaner.md) for the full workflow, scan categories, review columns, protection rules, and backup behavior.
+See [Registry Cleaner](Registry-Cleaner) for the full workflow, scan categories, review columns, protection rules, and backup behavior.
 
 ## Clean Xbox Data
 
@@ -144,8 +144,8 @@ This marks files as **Unpinned** (Online Only) and removes the **Always keep on 
 
 ## What Cleanup does not do
 
-- It does not uninstall applications. Use [Updates and Software](Updates-and-Software.md) or Windows Settings.
-- It does not remove drivers. Use [Drivers](Drivers.md).
+- It does not uninstall applications. Use [Updates and Software](Updates-and-Software) or Windows Settings.
+- It does not remove drivers. Use [Drivers](Drivers).
 - It does not empty the Recycle Bin unless a rule explicitly targets it.
 - It does not securely erase data. Deleted files may be recoverable until overwritten.
 - It does not clean other user profiles unless a rule targets their folders and WMT has access.
@@ -160,8 +160,8 @@ This marks files as **Unpinned** (Online Only) and removes the **Always keep on 
 
 ## Related pages
 
-- [Registry Cleaner](Registry-Cleaner.md)
-- [Disk Usage Analyzer](Disk-Usage-Analyzer.md)
-- [Background Jobs and Tray](Background-Jobs-and-Tray.md)
-- [Settings and Data](Settings-and-Data.md)
-- [Security](Security.md)
+- [Registry Cleaner](Registry-Cleaner)
+- [Disk Usage Analyzer](Disk-Usage-Analyzer)
+- [Background Jobs and Tray](Background-Jobs-and-Tray)
+- [Settings and Data](Settings-and-Data)
+- [Security](Security)

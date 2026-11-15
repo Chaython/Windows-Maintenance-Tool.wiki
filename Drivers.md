@@ -165,8 +165,8 @@ Open **Remove Ghosts**, find the disconnected device, and remove it. Reconnect t
 
 ## Related pages
 
-- [My Device](My-Device.md)
-- [System Health](System-Health.md)
-- [Updates and Software](Updates-and-Software.md)
-- [Security](Security.md)
-- [Troubleshooting](Troubleshooting.md)
+- [My Device](My-Device)
+- [System Health](System-Health)
+- [Updates and Software](Updates-and-Software)
+- [Security](Security)
+- [Troubleshooting](Troubleshooting)

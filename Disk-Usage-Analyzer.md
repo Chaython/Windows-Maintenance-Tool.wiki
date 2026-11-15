@@ -78,7 +78,7 @@ The tree shows the selected folder's descendants. Columns are **Name**, **Size**
 
 **Recycle Bin** sends the selected item to the Windows Recycle Bin. It is not a secure erase and does not bypass the Recycle Bin's own size limits. Review the path in the confirmation and make sure you are not deleting a parent folder that contains something you need.
 
-The analyzer is a read-only inventory tool until you explicitly recycle an item. It does not clean temporary files or uninstall applications; use [Cleanup](Cleanup.md) for that.
+The analyzer is a read-only inventory tool until you explicitly recycle an item. It does not clean temporary files or uninstall applications; use [Cleanup](Cleanup) for that.
 
 ## Export a report
 
@@ -107,7 +107,7 @@ Reports contain full local paths and can reveal usernames and project names. Red
 
 ## Related pages
 
-- [Cleanup](Cleanup.md)
-- [My Device](My-Device.md)
-- [Utilities](Utilities.md)
-- [Settings and Data](Settings-and-Data.md)
+- [Cleanup](Cleanup)
+- [My Device](My-Device)
+- [Utilities](Utilities)
+- [Settings and Data](Settings-and-Data)

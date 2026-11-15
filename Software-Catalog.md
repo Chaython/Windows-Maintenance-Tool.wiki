@@ -1,6 +1,6 @@
 # Software Catalog
 
-The **Software Catalog** is a curated list of popular free applications that can be installed with WinGet without leaving WMT. It shares the Updates page with [Your Library](Game-Library.md) and is intended for quick first-time setup rather than full package discovery.
+The **Software Catalog** is a curated list of popular free applications that can be installed with WinGet without leaving WMT. It shares the Updates page with [Your Library](Game-Library) and is intended for quick first-time setup rather than full package discovery.
 
 ![Software Catalog with categories and app list](images/12-software-catalog.png)
 
@@ -75,7 +75,7 @@ Behavior details:
 
 - Already-installed rows are skipped. If every selected row is already installed, WMT reports **Nothing to Install**.
 - WinGet runs with `--accept-source-agreements --accept-package-agreements --disable-interactivity` and the exact package ID.
-- Game sources such as Epic or GOG route through the [Game Library](Game-Library.md) install flow instead of a silent WinGet install.
+- Game sources such as Epic or GOG route through the [Game Library](Game-Library) install flow instead of a silent WinGet install.
 - A failure is reported per package. One failed install does not necessarily stop the remaining selection.
 - When provider **Log files** is enabled, install transcripts are kept under `data\package-install-logs`.
 
@@ -91,7 +91,7 @@ The catalog does not pin versions. WinGet installs the current version offered b
 
 ## Related pages
 
-- [Updates and Software](Updates-and-Software.md)
-- [Game Library](Game-Library.md)
-- [Settings and Data](Settings-and-Data.md)
-- [Troubleshooting](Troubleshooting.md)
+- [Updates and Software](Updates-and-Software)
+- [Game Library](Game-Library)
+- [Settings and Data](Settings-and-Data)
+- [Troubleshooting](Troubleshooting)

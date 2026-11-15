@@ -17,7 +17,7 @@ WMT uses a single main window with a fixed navigation sidebar, a large content a
 | **Content area** | Displays the selected page, sub-view, or search results |
 | **Page action bars** | Hold the primary scan, apply, delete, export, and navigation controls for that page |
 
-The divider above the activity log can be dragged to resize the log. The window remembers its size and maximized state when **Remember Window Sizes** is enabled. The theme can be switched between dark and light; the choice persists across launches.
+The divider above the activity log can be dragged to resize the log. The main window remembers its size and maximized state. Resizable tool windows remember theirs when **Remember Window Sizes** is enabled. The theme can be switched between dark and light; the choice persists across launches.
 
 ## Pages at a glance
 
@@ -35,7 +35,7 @@ The divider above the activity log can be dragged to resize the log. The window 
 | Support | Support & Credits | Startup, background, update-scan, theme, and project links |
 | Download Stats | Latest Release Downloads | Informational release asset download counts |
 
-Dedicated guides for each page are listed on the [Home](Home.md) page.
+Dedicated guides for each page are listed on the [Home](Home) page.
 
 ## Quick Find
 
@@ -89,7 +89,7 @@ The activity log is the first place to check when something behaves unexpectedly
 - Some dialogs and error messages can be copied with **Ctrl+C** or by right-clicking.
 - Logs can contain usernames, paths, package IDs, device names, or network details. Review them before posting.
 
-The log is an on-screen convenience. Persistent diagnostics are controlled by **Debug Logs** and provider **Log files** settings; see [Background Jobs and Tray](Background-Jobs-and-Tray.md) and [Updates and Software](Updates-and-Software.md).
+The log is an on-screen convenience. Persistent diagnostics are controlled by **Debug Logs** and provider **Log files** settings; see [Background Jobs and Tray](Background-Jobs-and-Tray) and [Updates and Software](Updates-and-Software).
 
 ## Cards, action bars, and dialogs
 
@@ -123,7 +123,7 @@ WMT performs expensive work in background runspaces and processes so the window 
 - Opening Updates does not scan automatically. F5 or **Refresh All** is an explicit scan.
 - Closing the window may hide WMT to the tray instead of exiting, depending on your settings.
 
-If a page appears empty, check the activity log and the page status line before assuming there is no data. A provider or Windows component may still be loading or may have failed. See [Troubleshooting](Troubleshooting.md).
+If a page appears empty, check the activity log and the page status line before assuming there is no data. A provider or Windows component may still be loading or may have failed. See [Troubleshooting](Troubleshooting).
 
 ## Themes and accessibility
 
@@ -134,7 +134,7 @@ If a page appears empty, check the activity log and the page status line before 
 
 ## Related pages
 
-- [Keyboard Shortcuts](Keyboard-Shortcuts.md)
-- [Using WMT](Using-WMT.md)
-- [Background Jobs and Tray](Background-Jobs-and-Tray.md)
-- [Settings and Data](Settings-and-Data.md)
+- [Keyboard Shortcuts](Keyboard-Shortcuts)
+- [Using WMT](Using-WMT)
+- [Background Jobs and Tray](Background-Jobs-and-Tray)
+- [Settings and Data](Settings-and-Data)

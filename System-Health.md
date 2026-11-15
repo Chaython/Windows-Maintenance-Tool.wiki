@@ -84,7 +84,7 @@ chkdsk <drive>: /f /r
 - Other drives use `/f /r /x`, which dismounts the volume first.
 - The console prints per-drive results and a summary of completed and warned drives.
 
-CHKDSK `/r` scans for bad sectors and can take hours on large or slow disks. Do not run it unnecessarily on a healthy SSD; use the drive's own health tools and [My Device](My-Device.md) for a quick status check.
+CHKDSK `/r` scans for bad sectors and can take hours on large or slow disks. Do not run it unnecessarily on a healthy SSD; use the drive's own health tools and [My Device](My-Device) for a quick status check.
 
 ## What each tool repairs
 
@@ -101,11 +101,11 @@ CHKDSK `/r` scans for bad sectors and can take hours on large or slow disks. Do 
 - SFC and DISM report their own exit codes in the console. A non-zero code does not always mean the repair failed; read the message above it.
 - WMT writes a short summary to the activity log when a tool is launched or when DISM Check completes.
 - Repair consoles are separate processes. Their detailed output is not copied into the WMT activity log.
-- For persistent diagnostics, enable **Debug Logs** in [Support & Credits](Settings-and-Data.md).
+- For persistent diagnostics, enable **Debug Logs** in [Support & Credits](Background-Jobs-and-Tray).
 
 ## Related pages
 
-- [Utilities](Utilities.md)
-- [My Device](My-Device.md)
-- [Troubleshooting](Troubleshooting.md)
-- [Using WMT](Using-WMT.md)
+- [Utilities](Utilities)
+- [My Device](My-Device)
+- [Troubleshooting](Troubleshooting)
+- [Using WMT](Using-WMT)

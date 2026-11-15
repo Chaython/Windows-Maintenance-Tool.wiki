@@ -8,7 +8,7 @@
 
 ## Loading behavior
 
-The page is populated by background jobs. While data is loading, cards show placeholders such as **Gathering OS/security/account stats** or **Loading**. If **Bg Jobs** is disabled in [Support & Credits](Settings-and-Data.md), My Device cannot refresh its statistics and reports that scanning is disabled.
+The page is populated by background jobs. While data is loading, cards show placeholders such as **Gathering OS/security/account stats** or **Loading**. If **Bg Jobs** is disabled in [Support & Credits](Background-Jobs-and-Tray), My Device cannot refresh its statistics and reports that scanning is disabled.
 
 Some values are hardware-dependent. A desktop without a battery, a virtual machine, or a system without a TPM simply shows fewer fields or a not-applicable message.
 
@@ -21,7 +21,7 @@ Shows the Windows edition, version, build, architecture, install/uptime informat
 | Button | Action |
 | --- | --- |
 | **Update** | Opens Windows Update settings |
-| **Quick Fix** | Runs the guided SFC + DISM + temp-cleanup flow from [System Health](System-Health.md) |
+| **Quick Fix** | Runs the guided SFC + DISM + temp-cleanup flow from [System Health](System-Health) |
 | **WinRE** | Checks Windows Recovery Environment status with `reagentc /info` |
 | **Report** | Generates a system report (systeminfo, ipconfig, driverquery) |
 | **Restore** | Opens the System Restore manager |
@@ -31,13 +31,13 @@ Shows the Windows edition, version, build, architecture, install/uptime informat
 
 ### Network Info
 
-Shows the active adapters, IP addresses, gateway, DNS servers, link speed, and connection state. Buttons mirror the [Network & DNS](Network-and-DNS.md) page:
+Shows the active adapters, IP addresses, gateway, DNS servers, link speed, and connection state. Buttons mirror the [Network & DNS](Network-and-DNS) page:
 
 **IP Config**, **Flush DNS**, **Wi-Fi**, **Repair**, **DNS**, **Hosts**, **AdBlock**, and **Routes**.
 
 ### Processor (CPU)
 
-Shows the processor model, core/thread count, base or current clock, and related platform details. This is an informational card; CPU power settings live under **Power & Performance** in [Tweaks](Tweaks.md).
+Shows the processor model, core/thread count, base or current clock, and related platform details. This is an informational card; CPU power settings live under **Power & Performance** in [Tweaks](Tweaks).
 
 ### Battery / Power
 
@@ -47,7 +47,7 @@ Shows battery health, charge level, charging status, the active power plan and p
 | --- | --- |
 | **Ultimate** | Enables the Ultimate Performance power plan |
 | **Hibernate Toggle** | Turns hibernation on or off; disabling also removes `hiberfil.sys` |
-| **Saver Off / 20% / 50%** | Sets the battery-saver threshold |
+| **Saver Off**, **Saver 20%**, **Saver 50%** | Sets the battery-saver threshold |
 | **USB Suspend** | Toggles USB selective suspend for the active power plan |
 | **PCIe Power Savings** | Sets PCI Express link-state power management |
 
@@ -83,7 +83,7 @@ Shows the motherboard, BIOS/UEFI version, and related platform/TPM/chipset detai
 | **Clean** | Removes old driver versions |
 | **Restore** | Restores drivers from a backup |
 
-These are shortcuts to the [Drivers](Drivers.md) workflows and use the same safeguards.
+These are shortcuts to the [Drivers](Drivers) workflows and use the same safeguards.
 
 ### Storage Drives
 
@@ -97,7 +97,7 @@ Shows each volume and disk with capacity, free space, file system, media type, a
 | **CHKDSK** | Runs the all-drive CHKDSK flow |
 | **Disk Cleanup** | Opens Windows Disk Cleanup |
 | **Temp Files** | Runs WMT temporary-file cleanup |
-| **Disk Usage** | Opens the [Disk Usage Analyzer](Disk-Usage-Analyzer.md) |
+| **Disk Usage** | Opens the [Disk Usage Analyzer](Disk-Usage-Analyzer) |
 
 ## Export a device summary
 
@@ -121,9 +121,9 @@ Exports can contain the computer name, usernames, IP and MAC addresses, serial n
 
 ## Related pages
 
-- [System Health](System-Health.md)
-- [Disk Usage Analyzer](Disk-Usage-Analyzer.md)
-- [Drivers](Drivers.md)
-- [Network and DNS](Network-and-DNS.md)
-- [Utilities](Utilities.md)
-- [Settings and Data](Settings-and-Data.md)
+- [System Health](System-Health)
+- [Disk Usage Analyzer](Disk-Usage-Analyzer)
+- [Drivers](Drivers)
+- [Network and DNS](Network-and-DNS)
+- [Utilities](Utilities)
+- [Settings and Data](Settings-and-Data)

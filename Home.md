@@ -14,32 +14,32 @@ WMT is built with PowerShell and WPF. It is distributed as a portable executable
 
 | If you want to… | Read |
 | --- | --- |
-| Install, update, or remove WMT | [Installation](Installation.md) |
-| Learn the window layout, search, and shortcuts | [Interface and Navigation](Interface-and-Navigation.md) |
-| Follow safe task-based workflows | [Using WMT](Using-WMT.md) |
-| Check for and apply software updates | [Updates and Software](Updates-and-Software.md) |
-| Browse or install popular applications | [Software Catalog](Software-Catalog.md) |
-| Manage Steam, Epic, and GOG games | [Game Library](Game-Library.md) |
-| Repair Windows files and disk errors | [System Health](System-Health.md) |
-| Review hardware, battery, and storage details | [My Device](My-Device.md) |
-| Find what is using disk space | [Disk Usage Analyzer](Disk-Usage-Analyzer.md) |
-| Clean temporary files, caches, and traces | [Cleanup](Cleanup.md) |
-| Scan and back up the registry | [Registry Cleaner](Registry-Cleaner.md) |
-| Compress folders or drives | [Compact Compression](Compact-Compression.md) |
-| Inventory and clean driver packages | [Drivers](Drivers.md) |
-| Change DNS, hosts, or network settings | [Network and DNS](Network-and-DNS.md) |
-| Manage Windows Firewall rules | [Firewall](Firewall.md) |
-| Change Windows settings safely | [Tweaks](Tweaks.md) |
-| Manage startup items and restore points | [Startup and Restore](Startup-and-Restore.md) |
-| Use reports, WinRE, .NET, and other tools | [Utilities](Utilities.md) |
-| Understand tray mode and background work | [Background Jobs and Tray](Background-Jobs-and-Tray.md) |
-| Find settings and generated files | [Settings and Data](Settings-and-Data.md) |
-| Learn keyboard shortcuts | [Keyboard Shortcuts](Keyboard-Shortcuts.md) |
-| Fix a problem | [Troubleshooting](Troubleshooting.md) |
-| Verify a download or review security | [Security](Security.md) |
-| Understand local data handling | [Privacy](Privacy.md) |
-| Choose stable or rolling builds | [Updates and Releases](Updates-and-Releases.md) |
-| Build or contribute to WMT | [Developer Guide](Developer-Guide.md) |
+| Install, update, or remove WMT | [Installation](Installation) |
+| Learn the window layout, search, and shortcuts | [Interface and Navigation](Interface-and-Navigation) |
+| Follow safe task-based workflows | [Using WMT](Using-WMT) |
+| Check for and apply software updates | [Updates and Software](Updates-and-Software) |
+| Browse or install popular applications | [Software Catalog](Software-Catalog) |
+| Manage Steam, Epic, and GOG games | [Game Library](Game-Library) |
+| Repair Windows files and disk errors | [System Health](System-Health) |
+| Review hardware, battery, and storage details | [My Device](My-Device) |
+| Find what is using disk space | [Disk Usage Analyzer](Disk-Usage-Analyzer) |
+| Clean temporary files, caches, and traces | [Cleanup](Cleanup) |
+| Scan and back up the registry | [Registry Cleaner](Registry-Cleaner) |
+| Compress folders or drives | [Compact Compression](Compact-Compression) |
+| Inventory and clean driver packages | [Drivers](Drivers) |
+| Change DNS, hosts, or network settings | [Network and DNS](Network-and-DNS) |
+| Manage Windows Firewall rules | [Firewall](Firewall) |
+| Change Windows settings safely | [Tweaks](Tweaks) |
+| Manage startup items and restore points | [Startup and Restore](Startup-and-Restore) |
+| Use reports, WinRE, .NET, and other tools | [Utilities](Utilities) |
+| Understand tray mode and background work | [Background Jobs and Tray](Background-Jobs-and-Tray) |
+| Find settings and generated files | [Settings and Data](Settings-and-Data) |
+| Learn keyboard shortcuts | [Keyboard Shortcuts](Keyboard-Shortcuts) |
+| Fix a problem | [Troubleshooting](Troubleshooting) |
+| Verify a download or review security | [Security](Security) |
+| Understand local data handling | [Privacy](Privacy) |
+| Choose stable or rolling builds | [Updates and Releases](Updates-and-Releases) |
+| Build or contribute to WMT | [Developer Guide](Developer-Guide) |
 
 ## What WMT can do
 
@@ -58,7 +58,7 @@ The exact tools and available actions vary by WMT version, Windows edition and b
 ## Requirements and permissions
 
 - Windows 10 or Windows 11.
-- PowerShell 5.1 or later when running `WMT-GUI.ps1` directly.
+- Windows PowerShell 5.1 when running `WMT-GUI.ps1` directly. PowerShell 7 can load the script but is not the supported runtime.
 - Internet access for online scans, provider metadata, downloads, and community cleaner definitions. Many local tools work offline.
 - Administrator access for many maintenance actions. Some actions request elevation individually; the source batch launcher requests elevation when starting WMT.
 

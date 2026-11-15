@@ -96,7 +96,7 @@ Right-click a row for the full context menu.
 
 | Action | Steam | Epic/Legendary | GOG/GOGDL |
 | --- | --- | --- | --- |
-| **Launch / Play** | `steam://run/<appid>` | `legendary launch <id>` | Finds a likely game executable in the install folder and runs it; otherwise opens the folder |
+| **Launch / Play** | `steam://rungameid/<id>` | `legendary launch <id>` | Finds a likely game executable in the install folder and runs it; otherwise opens the folder |
 | **Repair** | `steam://validate/<appid>` | `legendary verify <id>` | `gogdl repair <id> --path <install dir>` |
 | **Uninstall / Delete** | Steam uninstall flow | Legendary uninstall | GOGDL uninstall or tracked-folder removal |
 | **Go to install directory** | Opens the manifest install path | Opens the Legendary install path | Opens the tracked install path |
@@ -132,8 +132,8 @@ If a provider tool is missing, enable or install it from **Updates > Providers**
 
 ## Related pages
 
-- [Updates and Software](Updates-and-Software.md)
-- [Software Catalog](Software-Catalog.md)
-- [Background Jobs and Tray](Background-Jobs-and-Tray.md)
-- [Settings and Data](Settings-and-Data.md)
-- [Troubleshooting](Troubleshooting.md)
+- [Updates and Software](Updates-and-Software)
+- [Software Catalog](Software-Catalog)
+- [Background Jobs and Tray](Background-Jobs-and-Tray)
+- [Settings and Data](Settings-and-Data)
+- [Troubleshooting](Troubleshooting)

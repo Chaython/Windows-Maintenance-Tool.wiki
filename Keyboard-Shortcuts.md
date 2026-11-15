@@ -7,7 +7,7 @@ WMT uses a small set of context-sensitive shortcuts. They reuse the visible page
 | Shortcut | Behavior |
 | --- | --- |
 | **F5** | Refreshes the visible Updates, Drivers, Firewall, or Your Library view when its refresh action is enabled |
-| **Ctrl+F** | Focuses the active page's search field; when the activity log has focus, searches the log; otherwise focuses Quick Find |
+| **Ctrl+F** | Focuses the active page's search field; when the activity log or its search box has focus, focuses the log search; otherwise focuses Quick Find |
 | **Ctrl+Shift+F** | Focuses global Quick Find |
 
 ### F5 details
@@ -85,8 +85,8 @@ Copying rows is useful for support requests, but review the text for usernames, 
 
 ## Related pages
 
-- [Interface and Navigation](Interface-and-Navigation.md)
-- [Using WMT](Using-WMT.md)
-- [Updates and Software](Updates-and-Software.md)
-- [Drivers](Drivers.md)
-- [Game Library](Game-Library.md)
+- [Interface and Navigation](Interface-and-Navigation)
+- [Using WMT](Using-WMT)
+- [Updates and Software](Updates-and-Software)
+- [Drivers](Drivers)
+- [Game Library](Game-Library)

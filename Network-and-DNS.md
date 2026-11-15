@@ -42,7 +42,7 @@ The DNS buttons apply a preset to every active, non-virtual adapter:
 | --- | --- |
 | **Google DNS** | `8.8.8.8`, `8.8.4.4` |
 | **Cloudflare** | `1.1.1.1`, `1.0.0.1` |
-| **Quad9** | `9.9.9.9` |
+| **Quad9** | `9.9.9.9`, `149.112.112.112` |
 | **AdGuard** | `94.140.14.14`, `94.140.15.15` |
 | **Auto (DHCP)** | Resets the adapter to automatic DNS |
 | **Custom...** | Opens the Custom DNS dialog |
@@ -132,8 +132,8 @@ The download requires internet access. Large block lists can make the hosts file
 
 ## Related pages
 
-- [Firewall](Firewall.md)
-- [My Device](My-Device.md)
-- [Tweaks](Tweaks.md)
-- [Troubleshooting](Troubleshooting.md)
-- [Security](Security.md)
+- [Firewall](Firewall)
+- [My Device](My-Device)
+- [Tweaks](Tweaks)
+- [Troubleshooting](Troubleshooting)
+- [Security](Security)

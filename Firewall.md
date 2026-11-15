@@ -57,8 +57,8 @@ Behavior:
 - **Add Rule** creates the rule with `New-NetFirewallRule`.
 - **Edit** changes direction, action, protocol, and port with `Set-NetFirewallRule`. The display name is not renamed by the edit flow.
 - A blank local port creates a rule that is not port-specific.
-- Rules created here use the standard profile and do not set a program path, remote address, or service.
-- Invalid port text or a duplicate name produces an error dialog and no change.
+- Rules created here use the default profile and do not set a program path, remote address, or service.
+- Invalid port text produces an error dialog and no change.
 
 Blocking inbound traffic can break file sharing, remote desktop, game hosting, and local development servers. Allowing inbound traffic exposes a listening service to the network.
 
@@ -123,7 +123,7 @@ Use **Delete All** only on a test system or when you are rebuilding the firewall
 
 ## Related pages
 
-- [Network and DNS](Network-and-DNS.md)
-- [Security](Security.md)
-- [Tweaks](Tweaks.md)
-- [Troubleshooting](Troubleshooting.md)
+- [Network and DNS](Network-and-DNS)
+- [Security](Security)
+- [Tweaks](Tweaks)
+- [Troubleshooting](Troubleshooting)

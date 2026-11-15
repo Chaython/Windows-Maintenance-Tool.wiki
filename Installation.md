@@ -8,7 +8,7 @@ Windows Maintenance Tool (WMT) is distributed as a portable executable. WinGet c
 | --- | --- | --- |
 | WinGet | Most users | Package-managed portable app, Start menu entry, and `wmt` command alias |
 | Portable release | Users who want to manage the executable themselves | Download and run the EXE; keep it in a stable folder |
-| PowerShell script | Contributors and users running from source | Requires PowerShell 5.1+ and the project files |
+| PowerShell script | Contributors and users running from source | Requires Windows PowerShell 5.1 and the project files |
 
 All methods run the same application. The difference is how the files are installed, updated, and removed.
 
@@ -26,7 +26,7 @@ If WinGet asks you to accept source or package agreements, review them and follo
 wmt
 ```
 
-You can also find Windows Maintenance Tool in the Start menu. If the `wmt` command is not recognized, see [Troubleshooting](Troubleshooting.md#the-wmt-command-is-not-recognized).
+You can also find Windows Maintenance Tool in the Start menu. If the `wmt` command is not recognized, see [Troubleshooting](Troubleshooting#the-wmt-command-is-not-recognized).
 
 ### Upgrade or remove a WinGet installation
 
@@ -37,13 +37,13 @@ winget upgrade --id Chaython.WindowsMaintenanceTool --exact
 winget uninstall --id Chaython.WindowsMaintenanceTool --exact
 ```
 
-Do not move or manually delete files from the WinGet-managed installation directory. Uninstalling the application and deleting its separate settings or generated data are different operations; review [Settings and Data](Settings-and-Data.md) and [Privacy](Privacy.md) before removing user data.
+Do not move or manually delete files from the WinGet-managed installation directory. Uninstalling the application and deleting its separate settings or generated data are different operations; review [Settings and Data](Settings-and-Data) and [Privacy](Privacy) before removing user data.
 
 ## Download the portable release
 
 1. Open the official [latest stable release](https://github.com/Chaython/Windows-Maintenance-Tool/releases/latest).
 2. Download `WindowsMaintenanceTool.exe`. For a newer release, also download `WindowsMaintenanceTool.exe.sha256` and, when present, `WindowsMaintenanceTool.exe.sigstore.json`.
-3. Verify the download as described in [Security](Security.md).
+3. Verify the download as described in [Security](Security).
 4. Save the EXE in a folder you control, such as a dedicated folder under your user profile.
 5. Run the EXE. If Windows displays a security warning, verify the release before deciding whether to continue.
 
@@ -58,13 +58,12 @@ Windows-Maintenance-Tool\
 ├─ WindowsMaintenanceTool.exe
 └─ data\
    ├─ settings.json
-   ├─ compact-tracker.json
    ├─ RegistryBackups\
    ├─ hosts_backups\
    └─ reports and caches...
 ```
 
-WMT creates the `data` folder next to the application or script when it needs to store settings, reports, backups, or caches. Exact contents depend on the features you use. See [Settings and Data](Settings-and-Data.md) for the full list.
+WMT creates the `data` folder next to the application or script when it needs to store settings, reports, backups, or caches. Exact contents depend on the features you use. See [Settings and Data](Settings-and-Data) for the full list.
 
 ## Run from the source repository
 
@@ -89,13 +88,13 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\WMT-GUI.ps1
 
 The repository also contains `Start_WMT_GUI.bat`. Unlike direct script launch, the batch launcher requests administrator elevation when starting WMT and performs online update checks. Inspect the current launcher contents and its download sources before using it, especially when working from a source checkout.
 
-For build instructions, see the [Developer Guide](Developer-Guide.md).
+For build instructions, see the [Developer Guide](Developer-Guide).
 
 ## First launch
 
 1. Confirm the title bar shows the expected WMT version.
 2. Let the application finish its initial background loading. The Tweaks and My Device pages may show a loading overlay while state is collected.
-3. Open **Support & Credits** and review the startup, tray, background-job, and update-scan toggles. They are described in [Background Jobs and Tray](Background-Jobs-and-Tray.md).
+3. Open **Support & Credits** and review the startup, tray, background-job, and update-scan toggles. They are described in [Background Jobs and Tray](Background-Jobs-and-Tray).
 4. Open **Updates > Providers** and enable only the package sources you actually use.
 5. Run an inventory or scan before running any delete, repair, or toggle action.
 6. Create a restore point if you plan broad system changes and System Protection is available.
@@ -135,4 +134,4 @@ Do not update a running portable copy in place. Close the main window and exit f
 4. Disable or remove any WMT-created startup entry, scheduled task, or context-menu entry that remains.
 5. Remove WMT-specific data folders only after identifying them positively. Do not delete broad `%APPDATA%` or `%LOCALAPPDATA%` directories.
 
-See [Settings and Data](Settings-and-Data.md) for paths and safe cleanup guidance.
+See [Settings and Data](Settings-and-Data) for paths and safe cleanup guidance.
