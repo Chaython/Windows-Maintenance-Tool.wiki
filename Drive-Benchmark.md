@@ -4,6 +4,10 @@
 
 Open it from **My Device > Storage Drives > Benchmark**. The page is also linked from [Utilities](Utilities) and [Using WMT](Using-WMT).
 
+![Drive Benchmark window running the WMT profile](images/24-drive-benchmark.png)
+
+*Drive Benchmark during a 64 MB WMT-profile run on two NVMe drives. The output header records the profile, block sizes, test span, cooldown, and cache caveat. Use 1024 MB for comparisons; the 64 MB size is shown to illustrate the small-test warning.*
+
 > **The benchmark writes data.** It creates a test file as large as the selected test size, so make sure the drive has enough free space and that the data on it is backed up. Do not run storage stress tests on a drive that is failing or that contains the only copy of important data.
 
 ## What it does
