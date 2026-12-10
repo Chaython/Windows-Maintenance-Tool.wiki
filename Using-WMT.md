@@ -61,6 +61,12 @@ Open **Utilities > Disk Usage** or **My Device > Storage Drives > Disk Usage**, 
 
 See [Disk Usage Analyzer](Disk-Usage-Analyzer).
 
+### Benchmark a drive
+
+Open **My Device > Storage Drives > Benchmark**, choose the target and test size, select the **WMT** or **CrystalDiskMark-compatible** profile, and click **Run Benchmark**. Use **1024 MB** for comparisons. The run writes a temporary file to the drive and deletes it when it finishes.
+
+See [Drive Benchmark](Drive-Benchmark).
+
 ### Clean temporary files and caches
 
 Open **Cleanup > Delete Temp Files**. The advanced cleaner lets you filter rules, analyze targets, and clean only what you select. Review protected or in-use items instead of forcing them.
@@ -164,6 +170,7 @@ Never include passwords, API keys, session tokens, or unredacted credential file
 - [Game Library](Game-Library)
 - [System Health](System-Health)
 - [My Device](My-Device)
+- [Drive Benchmark](Drive-Benchmark)
 - [Disk Usage Analyzer](Disk-Usage-Analyzer)
 - [Cleanup](Cleanup)
 - [Registry Cleaner](Registry-Cleaner)

@@ -92,7 +92,7 @@ Shows each volume and disk with capacity, free space, file system, media type, a
 | Button | Action |
 | --- | --- |
 | **Disk Mgmt** | Opens Windows Disk Management |
-| **Benchmark** | Runs a drive benchmark |
+| **Benchmark** | Opens the [Drive Benchmark](Drive-Benchmark) window for the selected drive |
 | **Trim / Defrag** | Optimizes the selected drive |
 | **CHKDSK** | Runs the all-drive CHKDSK flow |
 | **Disk Cleanup** | Opens Windows Disk Cleanup |
@@ -121,6 +121,7 @@ Exports can contain the computer name, usernames, IP and MAC addresses, serial n
 
 ## Related pages
 
+- [Drive Benchmark](Drive-Benchmark)
 - [System Health](System-Health)
 - [Disk Usage Analyzer](Disk-Usage-Analyzer)
 - [Drivers](Drivers)

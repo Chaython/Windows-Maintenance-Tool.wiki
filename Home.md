@@ -22,6 +22,7 @@ WMT is built with PowerShell and WPF. It is distributed as a portable executable
 | Manage Steam, Epic, and GOG games | [Game Library](Game-Library) |
 | Repair Windows files and disk errors | [System Health](System-Health) |
 | Review hardware, battery, and storage details | [My Device](My-Device) |
+| Measure drive read and write speed | [Drive Benchmark](Drive-Benchmark) |
 | Find what is using disk space | [Disk Usage Analyzer](Disk-Usage-Analyzer) |
 | Clean temporary files, caches, and traces | [Cleanup](Cleanup) |
 | Scan and back up the registry | [Registry Cleaner](Registry-Cleaner) |
@@ -50,7 +51,7 @@ WMT is built with PowerShell and WPF. It is distributed as a portable executable
 - **Drivers:** inventory third-party Driver Store packages, classify their usage, back them up, and remove ghost or old packages with safeguards.
 - **Network:** flush DNS, reset networking, choose DNS providers, configure DNS-over-HTTPS, edit hosts, and manage firewall rules.
 - **Tuning:** state-aware toggles for Windows services, power, Explorer, taskbar, privacy, gaming, updates, and more, with JSON export/import.
-- **Storage:** WinDirStat-style disk usage analysis and tracked NTFS/Compact compression with an optional scheduled task.
+- **Storage:** WinDirStat-style disk usage analysis, drive read/write benchmarking, and tracked NTFS/Compact compression with an optional scheduled task.
 - **Management:** startup apps, scheduled tasks, context-menu entries, services, and System Restore points.
 
 The exact tools and available actions vary by WMT version, Windows edition and build, installed providers, sign-in state, network access, and permissions.

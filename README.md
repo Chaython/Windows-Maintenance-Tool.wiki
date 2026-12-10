@@ -21,6 +21,7 @@ This wiki documents Windows Maintenance Tool (WMT), a portable Windows maintenan
 | [Game Library](Game-Library) | Steam, Epic/Legendary, GOG/GOGDL libraries, installs, imports, and repairs |
 | [System Health](System-Health) | Quick Fix, SFC, DISM, CHKDSK, and result handling |
 | [My Device](My-Device) | Hardware, battery, storage, network, driver shortcuts, and reports |
+| [Drive Benchmark](Drive-Benchmark) | Sequential and random drive tests, WMT and CrystalDiskMark-compatible profiles, and result interpretation |
 | [Disk Usage Analyzer](Disk-Usage-Analyzer) | Treemap scans, Details view, navigation, deletion, and export |
 | [Cleanup](Cleanup) | Basic cleanup, advanced cleaner rules, scheduling, and OneDrive space |
 | [Registry Cleaner](Registry-Cleaner) | Scan targets, results, risk/confidence, backups, and review-only findings |
@@ -30,7 +31,7 @@ This wiki documents Windows Maintenance Tool (WMT), a portable Windows maintenan
 | [Firewall](Firewall) | Rule inventory, add/edit/enable/delete, import/export, and reset actions |
 | [Tweaks](Tweaks) | Tweak groups, state-aware buttons, export/import, and high-risk settings |
 | [Startup and Restore](Startup-and-Restore) | Startup apps, tasks, context menus, services, and System Restore |
-| [Utilities](Utilities) | Reports, WinRE, SSD trim, .NET, Group Policy, activation, and context-menu tools |
+| [Utilities](Utilities) | Reports, WinRE, SSD trim, drive benchmark, .NET, Group Policy, activation, and context-menu tools |
 
 ## Operation and reference
 

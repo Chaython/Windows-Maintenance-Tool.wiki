@@ -1,6 +1,6 @@
 # Utilities
 
-**Utilities** is the toolbox page: system reports, SSD trim, compact compression, Windows Recovery Environment status, restore and startup managers, activation, task scheduling, context-menu customization, GPU reset, disk usage, and repair actions for Windows Update, .NET, and Group Policy.
+**Utilities** is the toolbox page: system reports, SSD trim, drive benchmarking, compact compression, Windows Recovery Environment status, restore and startup managers, activation, task scheduling, context-menu customization, GPU reset, disk usage, and repair actions for Windows Update, .NET, and Group Policy.
 
 ![Utilities page with system tools and repair actions](images/08-utilities.png)
 
@@ -43,6 +43,17 @@ The reports contain hardware, Windows, network, and driver details, including co
 - If `Optimize-Volume` fails, WMT falls back to `defrag <drive>: /L` (retrim).
 
 Trim is a maintenance operation, not a repair. It tells the SSD which blocks are no longer in use. It does not defragment an SSD and does not fix file-system corruption. Use [System Health](System-Health) for CHKDSK.
+
+### Drive Benchmark
+
+The **Drive Benchmark** window is opened from [My Device](My-Device) > **Storage Drives** > **Benchmark**, not from a button on Utilities.
+
+It writes a temporary test file to the selected fixed drive and reports sequential and random read/write performance. Two profiles are available:
+
+- **WMT** measures 128 KiB sequential I/O at Q8T1 and Q1T1, 4 KiB random I/O at Q32T1 and Q1T1, and adds a multi-threaded `RND4K Q32T8` row. It reports the median of 3 measured passes after a discarded warm-up.
+- **CrystalDiskMark-compatible** uses 1 MiB sequential blocks, 4 KiB random blocks, the full test-file span for random I/O, and reports the best of 3 measured passes.
+
+Use **1024 MB** for comparisons. See [Drive Benchmark](Drive-Benchmark) for the full methodology, test rows, example results, and the explanation of why 1 MiB QD1 and 128 KiB QD1 sequential results differ.
 
 ### Check WinRE
 
@@ -142,6 +153,7 @@ If the packages are absent, the install fails with a message. A reboot may be re
 
 ## Related pages
 
+- [Drive Benchmark](Drive-Benchmark)
 - [Startup and Restore](Startup-and-Restore)
 - [Compact Compression](Compact-Compression)
 - [Disk Usage Analyzer](Disk-Usage-Analyzer)

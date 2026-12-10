@@ -15,6 +15,7 @@
 - [Game Library](Game-Library)
 - [System Health](System-Health)
 - [My Device](My-Device)
+- [Drive Benchmark](Drive-Benchmark)
 - [Disk Usage Analyzer](Disk-Usage-Analyzer)
 - [Cleanup](Cleanup)
 - [Registry Cleaner](Registry-Cleaner)
