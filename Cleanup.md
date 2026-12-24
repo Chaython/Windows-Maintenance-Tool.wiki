@@ -66,7 +66,9 @@ Rule sources are cached under `data` (`winapp2.ini`, `winapp3.ini`, `cleanerml_c
 
 ### Analyze and preview
 
-**Analyze** evaluates the selected rules and opens a preview window. Nothing is deleted during analysis.
+**Analyze** evaluates the selected rules and opens a preview window. Analysis is read-only: nothing is deleted or modified, including rules that normally truncate files or vacuum SQLite databases. Scans run in pooled background workers, check for cancellation cooperatively when the progress window is closed, and return sorted, deduplicated results.
+
+**Status** shows protection reasons when an item is protected. WMT combines reasons such as `System attribute`, `System-owned`, `Access denied`, and `In use`. System-owned roots include `%SystemRoot%\Temp`, `%SystemRoot%\Logs`, `%SystemRoot%\System32`, `SysWOW64`, `WinSxS`, `servicing`, `SystemResources`, `WindowsApps`, and Windows Defender locations.
 
 Preview columns:
 
@@ -90,6 +92,21 @@ Protected entries are never deleted by **Clean All**. **Clean All** confirms wit
 ### Automatic cleaning
 
 The **Auto clean** interval runs the cleaner in the background while WMT is open or in the tray and Background Jobs are enabled. It uses the saved enabled-rule selection, not the current dialog selection. Automatic runs are recorded in the activity log and in `data\cleaner-auto-last.json`. See [Background Jobs and Tray](Background-Jobs-and-Tray).
+
+### Cleaner engine and performance
+
+Cleaner scanning and analysis use an embedded C# scanner that WMT compiles in the background at startup with `Add-Type`. It handles built-in robust rules and CleanerML search modes (`file`, `glob`, `walk.files`, `walk.all`, `walk.top`, and `deep`), applies regex/type filters and Winapp2 `ExcludeKeys`, and returns sorted, deduplicated targets. The original PowerShell scan paths remain as an automatic fallback if the accelerator is unavailable or a pattern cannot be parsed.
+
+Analyze rows and deletion targets use the same matching, protection, and exclusion rules. Worker analysis honors `ExcludeKeys`, registry (`winreg`) destinations are previewed with hive/shared-store guards, command/process actions are not run during analysis, and `truncate`/`sqlite.vacuum` rules skip directories and filter SQLite files consistently in both main and worker paths.
+
+Real-world benchmark on a saved selection of 13 built-in cleaners (no community rule sets enabled; 23,366 rows / 3.42 GB; read-only Analyze):
+
+| Version | Runs | Median | Result |
+| --- | --- | --- | --- |
+| Before (PowerShell scanner) | 45.03 s / 47.44 s / 49.86 s | 47.44 s | Baseline |
+| After (embedded C# scanner) | 6.85 s / 6.89 s / 6.90 s | 6.89 s | **6.89x faster** (~85.5% less time, ~40.5 s saved) |
+
+The benchmark matched row counts and protection results; the only difference was one live file in `%SystemRoot%\Temp` changing size during the scan. The C# accelerator compiled once in 229–270 ms at startup, outside the Analyze timing.
 
 ## Fix Shortcuts (Broken Shortcut Manager)
 
