@@ -36,3 +36,4 @@
 - [Privacy](Privacy)
 - [Updates and Releases](Updates-and-Releases)
 - [Developer Guide](Developer-Guide)
+- [C# DLL caching](C-DLL-Caching)

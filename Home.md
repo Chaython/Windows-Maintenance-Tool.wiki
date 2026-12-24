@@ -40,6 +40,7 @@ WMT is built with PowerShell and WPF. It is distributed as a portable executable
 | Verify a download or review security | [Security](Security) |
 | Understand local data handling | [Privacy](Privacy) |
 | Choose stable or rolling builds | [Updates and Releases](Updates-and-Releases) |
+| Learn how embedded C# compiles and caches | [C# DLL caching](C-DLL-Caching) |
 | Build or contribute to WMT | [Developer Guide](Developer-Guide) |
 
 ## What WMT can do
